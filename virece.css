@@ -1,0 +1,7 @@
+/* Full-width hero */
+.s-block--fixed-banner > .container{max-width:100%!important;width:100%!important;padding:0!important}
+.s-block--fixed-banner .banner{display:block!important;border-radius:0!important;box-shadow:none!important}
+.s-block--fixed-banner .banner img{width:100%!important;height:auto!important;display:block!important}
+
+/* بنرات لاحقة داخل container */
+section.s-block--banners.container{max-width:100%!important;width:100%!important;padding:0!important}
